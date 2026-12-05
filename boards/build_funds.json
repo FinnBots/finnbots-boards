@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17T13:46:54Z",
+ "updated": "2026-12-05T08:46:09Z",
  "funds": [
   {
    "id": "F1",
@@ -7,7 +7,7 @@
    "kind": "level pack",
    "target": 1000,
    "open": true,
-   "raised": 100
+   "raised": 300
   }
  ]
 }
